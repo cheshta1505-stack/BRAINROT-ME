@@ -1,0 +1,9 @@
+.DS_Store
+Thumbs.db
+*.log
+*.apk
+*.exe
+.env
+.env.*
+node_modules/
+.vercel/

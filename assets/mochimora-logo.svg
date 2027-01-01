@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" role="img" aria-label="MOCHIMORA">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#191636"/>
+      <stop offset="52%" stop-color="#282159"/>
+      <stop offset="100%" stop-color="#132c4f"/>
+    </linearGradient>
+    <radialGradient id="aura" cx="50%" cy="42%" r="46%">
+      <stop offset="0%" stop-color="#22d3ee" stop-opacity="0.34"/>
+      <stop offset="48%" stop-color="#8b5cf6" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#191636" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="ringOuter" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#c4b5fd"/>
+      <stop offset="45%" stop-color="#22d3ee"/>
+      <stop offset="100%" stop-color="#5eead4"/>
+    </linearGradient>
+    <linearGradient id="ringGold" x1="0" y1="1" x2="1" y2="0">
+      <stop offset="0%" stop-color="#8b5cf6"/>
+      <stop offset="55%" stop-color="#fde047"/>
+      <stop offset="100%" stop-color="#fef9c3"/>
+    </linearGradient>
+    <linearGradient id="islTopL" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#99f6e4"/>
+      <stop offset="100%" stop-color="#22d3ee"/>
+    </linearGradient>
+    <linearGradient id="islTopR" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#5eead4"/>
+      <stop offset="100%" stop-color="#8b5cf6"/>
+    </linearGradient>
+    <linearGradient id="wordGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#f8fafc"/>
+      <stop offset="50%" stop-color="#fef9c3"/>
+      <stop offset="100%" stop-color="#bae6fd"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Square emblem frame -->
+  <rect x="8" y="8" width="496" height="496" rx="92" fill="url(#bgGrad)"/>
+  <rect x="18" y="18" width="476" height="476" rx="84" fill="none" stroke="url(#ringOuter)" stroke-opacity="0.35" stroke-width="3"/>
+  <circle cx="256" cy="218" r="190" fill="url(#aura)"/>
+
+  <!-- Subtle outer portal geometry -->
+  <polygon points="256,54 398,136 398,298 256,380 114,298 114,136" fill="none" stroke="url(#ringOuter)" stroke-width="11" stroke-linejoin="round"/>
+  <polygon points="256,78 377,148 377,286 256,356 135,286 135,148" fill="none" stroke="#c4b5fd" stroke-opacity="0.38" stroke-width="2.5" stroke-linejoin="round"/>
+
+  <!-- Diagonal orbit arc (soft gold accent) -->
+  <ellipse cx="256" cy="222" rx="166" ry="52" transform="rotate(-18 256 222)" fill="none" stroke="url(#ringGold)" stroke-width="5" stroke-opacity="0.88" stroke-dasharray="220 90 140 80"/>
+
+  <!-- Low-poly central floating island -->
+  <!-- Underbelly facets -->
+  <polygon points="166,226 256,268 256,332 212,296" fill="#6d28d9"/>
+  <polygon points="346,226 256,268 256,332 300,296" fill="#4c1d95"/>
+  <polygon points="212,296 256,332 256,268" fill="#8b5cf6" fill-opacity="0.85"/>
+  <polygon points="300,296 256,332 256,268" fill="#312e81" fill-opacity="0.9"/>
+  <polygon points="166,226 212,296 196,262" fill="#a78bfa"/>
+  <polygon points="346,226 300,296 316,262" fill="#5b21b6"/>
+
+  <!-- Island top surface facets -->
+  <polygon points="256,184 166,226 256,268" fill="url(#islTopL)"/>
+  <polygon points="256,184 346,226 256,268" fill="url(#islTopR)"/>
+  <polygon points="256,192 184,226 256,258 328,226" fill="#ffffff" fill-opacity="0.16"/>
+
+  <!-- Geometric portal spire rising above island -->
+  <polygon points="256,96 226,196 256,216" fill="#fef9c3"/>
+  <polygon points="256,96 286,196 256,216" fill="#fde047"/>
+  <polygon points="256,118 238,194 256,208" fill="#5eead4" fill-opacity="0.72"/>
+  <polygon points="256,118 274,194 256,208" fill="#22d3ee" fill-opacity="0.82"/>
+  <circle cx="256" cy="96" r="7" fill="#fef9c3"/>
+
+  <!-- Orbiting low-poly shards -->
+  <polygon points="148,142 162,158 148,176 134,158" fill="#5eead4"/>
+  <polygon points="364,148 377,162 364,178 352,162" fill="#c4b5fd"/>
+  <polygon points="342,296 353,306 342,318 331,306" fill="#fde047"/>
+  <polygon points="172,296 181,304 172,313 163,304" fill="#22d3ee"/>
+
+  <!-- Clean custom-tracked geometric wordmark -->
+  <text x="256" y="438" text-anchor="middle" fill="url(#wordGrad)"
+    font-family="'Segoe UI', 'Avenir Next', 'Montserrat', system-ui, sans-serif"
+    font-size="44" font-weight="700" letter-spacing="7">MOCHIMORA</text>
+  <line x1="152" y1="458" x2="360" y2="458" stroke="url(#ringOuter)" stroke-width="2.5" stroke-opacity="0.65" stroke-linecap="round"/>
+</svg>
