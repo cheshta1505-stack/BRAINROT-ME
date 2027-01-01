@@ -2,12 +2,7 @@
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "cleanUrls": true,
   "rewrites": [
-    { "source": "/", "destination": "/game.html" },
-    { "source": "/games", "destination": "/games.html" },
-    { "source": "/mochimora", "destination": "/mochimora.html" },
-    { "source": "/downloads", "destination": "/downloads.html" },
-    { "source": "/about", "destination": "/about.html" },
-    { "source": "/contact", "destination": "/contact.html" }
+    { "source": "/", "destination": "/game" }
   ],
   "headers": [
     {

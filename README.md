@@ -17,7 +17,7 @@ Built with clean static HTML, CSS, and vanilla JavaScript — zero build step re
 ├── gamestyle.css          # Responsive design system (desktop, tablet, mobile)
 ├── app.js                 # Shared mobile navigation, dynamic renderers, filters, lightbox, email helper
 ├── games-config.js        # Single source of truth for studio info, games, and download links
-├── vercel.json            # Static routing (cleanUrls, / -> /game.html rewrites) and security headers
+├── vercel.json            # Static routing (cleanUrls, / -> /game rewrite) and security headers
 ├── .gitignore             # Git ignore rules
 ├── README.md              # Documentation
 └── assets/
@@ -89,7 +89,7 @@ This site is configured for zero-build static hosting on Vercel:
 `vercel.json` handles:
 
 - `cleanUrls: true` (`/games`, `/mochimora`, `/downloads`, `/about`, `/contact`)
-- Root rewrite from `/` to `/game.html`
+- Root rewrite from `/` to `/game` (serves `game.html` with `cleanUrls: true`)
 - Security headers (`X-Content-Type-Options: nosniff`, `Referrer-Policy: strict-origin-when-cross-origin`)
 
 ### Local Preview
