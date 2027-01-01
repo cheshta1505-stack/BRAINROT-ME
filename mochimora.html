@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MOCHIMORA — BRAINROT ME</title>
+  <meta
+    name="description"
+    content="MOCHIMORA is a cooperative experimental physics adventure in the Unfinished Universe. Explore 10 worlds and 100 unique stages online or download for Android and Windows."
+  />
+  <meta property="og:title" content="MOCHIMORA — BRAINROT ME" />
+  <meta property="og:description" content="10 worlds, 100 unique stages, PLAY TOGETHER and RACE multiplayer, and motion-becomes-matter building." />
+  <meta name="theme-color" content="#171525" />
+  <link rel="icon" type="image/svg+xml" href="./assets/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="./gamestyle.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a class="brand" href="./game.html" aria-label="BRAINROT ME home">
+        <span class="brand-mark" aria-hidden="true">BM</span>
+        <span class="brand-text">BRAINROT ME</span>
+      </a>
+
+      <button class="nav-toggle" id="navToggle" type="button" aria-expanded="false" aria-controls="navLinks" aria-label="Toggle navigation menu">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav class="nav-links" id="navLinks" aria-label="Primary">
+        <a href="./game.html">Home</a>
+        <a href="./games.html" class="active">Games</a>
+        <a href="./downloads.html">Downloads</a>
+        <a href="./about.html">About</a>
+        <a href="./contact.html">Contact</a>
+        <a class="btn btn-primary btn-sm" href="https://mochimora.onrender.com/" target="_blank" rel="noopener noreferrer">Play Online</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- HERO -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <img src="./assets/mochimora-logo.svg" alt="MOCHIMORA emblem" class="game-emblem-lg" />
+          <p class="eyebrow">Available Now · First BRAINROT ME Release</p>
+          <h1>MOCHIMORA</h1>
+          <p class="hero-subtitle">
+            A cooperative experimental physics adventure in the Unfinished Universe. Explore
+            <strong>10 worlds</strong> and <strong>100 unique stages</strong> solo or with
+            <strong>2–5 players</strong> online. Turn your movements into physical structures,
+            carry resources, unlock hidden-key cages, and raise every world's monument.
+          </p>
+          <div class="cta-row">
+            <a class="btn btn-primary btn-lg" href="https://mochimora.onrender.com/" target="_blank" rel="noopener noreferrer">PLAY ONLINE</a>
+            <a class="btn btn-secondary btn-lg" href="#downloads">View Downloads</a>
+          </div>
+          <div id="mochimoraHeroDownloads" class="hero-dl-wrap"></div>
+        </div>
+
+        <div class="game-banner-card">
+          <img src="./assets/forest-gameplay.png" alt="MOCHIMORA Forest World gameplay screenshot" />
+          <div class="game-banner-meta">
+            <img src="./assets/mochimora-logo.svg" alt="MOCHIMORA emblem" class="game-emblem" />
+            <div>
+              <strong>MOCHIMORA v1.0.2</strong>
+              <span>10 Worlds · 100 Stages · Single Player &amp; Multiplayer</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- MODES & FEATURES -->
+    <section class="section">
+      <div class="container">
+        <div class="section-head-stack">
+          <p class="eyebrow">Overview</p>
+          <h2>Modes &amp; Core Mechanics</h2>
+          <p class="section-lead">Every feature below reflects the actual live MOCHIMORA game client and server.</p>
+        </div>
+
+        <div class="modes-grid">
+          <article class="card">
+            <span class="card-tag">Mode 01</span>
+            <h3>Single Player</h3>
+            <p>
+              Progress sequentially through all 10 worlds and 100 stages with local saves,
+              grounded energy checkpoints, hidden exploration routes, and permanent Diamond unlocks.
+            </p>
+          </article>
+          <article class="card">
+            <span class="card-tag">Mode 02</span>
+            <h3>Multiplayer — PLAY TOGETHER &amp; RACE</h3>
+            <p>
+              Host public or private rooms for <strong>2–5 players</strong> using 4-character invite codes.
+              All 10 worlds open immediately starting at Stage 1:
+              <strong>PLAY TOGETHER</strong> shares one set of 10 resources and one locked cage &amp; key;
+              <strong>RACE</strong> gives every player an independent set of 10 resources, their own key, and live rankings.
+            </p>
+          </article>
+        </div>
+
+        <div class="features-grid">
+          <article class="card">
+            <h3>Motion Becomes Matter</h3>
+            <p>
+              Hold <strong>Q</strong>, walk a shape on the ground, and release to materialize temporary
+              physical structures usable by you and your teammates.
+            </p>
+          </article>
+          <article class="card">
+            <h3>Resources, Keys &amp; Cages</h3>
+            <p>
+              Every stage holds 10 unique construction resources. Hold <strong>Z</strong> to carry items,
+              track down the distant golden key to unlock the caged resource, and deliver all 10 to raise the monument.
+            </p>
+          </article>
+          <article class="card">
+            <h3>Obstacles &amp; 5s Dizzy Wobble</h3>
+            <p>
+              Navigate moving platforms, hammers, rollers, crushers, wind zones, and bouncing traps with
+              zero lives and zero hit limits — hazards cause a brief ~5-second dizzy wobble with spinning stars.
+            </p>
+          </article>
+          <article class="card">
+            <h3>Cosmetics &amp; Try Before Buying</h3>
+            <p>
+              Visit the Maker Boutique for 12 redesigned 3D costumes, 5 free unified base Maker colors
+              (Coral, Sky Blue, Berry Pink, Sunny Gold, Mint Teal), 4 special finishes, trails, and
+              nameplates with non-destructive 3D try previews.
+            </p>
+          </article>
+          <article class="card">
+            <h3>5 Color-Bound Abilities</h3>
+            <p>
+              Coral (Turbo Dash), Sky Blue (Double Jump / Glide), Berry Pink (Energy Shield),
+              Sunny Gold (Magnetic Pull), and Mint Teal (Creation Boost) — consistent across homepage,
+              Store, and gameplay.
+            </p>
+          </article>
+          <article class="card">
+            <h3>Emotes &amp; Checkpoints</h3>
+            <p>
+              Use synced dances and emotes from the compact side panel, and respawn safely at grounded
+              energy checkpoints without resetting placed resources.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ALL 10 WORLDS -->
+    <section class="section section-alt" id="worlds">
+      <div class="container">
+        <div class="section-head-stack">
+          <p class="eyebrow">100 Unique Stages</p>
+          <h2>All 10 Worlds</h2>
+          <p class="section-lead">Each world features 10 individually designed stages with distinct layouts, obstacles, resources, and a final monument build.</p>
+        </div>
+
+        <div class="worlds-grid">
+          <article class="card world-card"><span class="world-num">01</span><h3>Forest World</h3><p>Jungle pathways, ruins, mushrooms, caverns, and the Forest Heart.</p><span class="world-meta">10 stages · Starter</span></article>
+          <article class="card world-card"><span class="world-num">02</span><h3>Ocean Paradise</h3><p>Tropical shores, coral domes, pirate coves, frozen floes, and the Ocean Heart.</p><span class="world-meta">10 stages</span></article>
+          <article class="card world-card"><span class="world-num">03</span><h3>Frozen Kingdom</h3><p>Snowy clocktowers, crystal glaciers, penguin harbors, ice castles, and the Winter Heart.</p><span class="world-meta">10 stages</span></article>
+          <article class="card world-card"><span class="world-num">04</span><h3>Candy Kingdom</h3><p>Lollipop meadows, cocoa rivers, gummy forests, and the Sugar Palace.</p><span class="world-meta">10 stages</span></article>
+          <article class="card world-card"><span class="world-num">05</span><h3>Desert Mysteries</h3><p>Golden dunes, oases, pyramids, sandstorms, and the Sunstone Secret.</p><span class="world-meta">10 stages</span></article>
+          <article class="card world-card"><span class="world-num">06</span><h3>Sky Kingdom</h3><p>Cloudtop lighthouses, airship ports, wind tunnels, and the Celestial Crown.</p><span class="world-meta">10 stages</span></article>
+          <article class="card world-card"><span class="world-num">07</span><h3>Lava Lands</h3><p>Magma rivers, obsidian fortresses, dragon sanctuaries, and the Eternal Flame.</p><span class="world-meta">10 stages</span></article>
+          <article class="card world-card"><span class="world-num">08</span><h3>Robo City</h3><p>Neon avenues, assembly factories, laser mazes, and the Robo Core.</p><span class="world-meta">10 stages</span></article>
+          <article class="card world-card"><span class="world-num">09</span><h3>Galaxy Frontier</h3><p>Moonbases, asteroid fields, starship graveyards, and the Galactic Core.</p><span class="world-meta">10 stages</span></article>
+          <article class="card world-card"><span class="world-num">10</span><h3>The Dream Dimension</h3><p>Surreal dreamscapes, mirror temples, clockwork islands, and The Last Dream.</p><span class="world-meta">10 stages</span></article>
+        </div>
+      </div>
+    </section>
+
+    <!-- HOW TO PLAY & CONTROLS -->
+    <section class="section" id="how-to-play">
+      <div class="container">
+        <div class="section-head-stack">
+          <p class="eyebrow">How to Play</p>
+          <h2>Structures &amp; Controls</h2>
+          <p class="section-lead">
+            Exact controls from MOCHIMORA's built-in 6-step guide. The guide opens from the homepage,
+            the bottom-left <code>GUIDE</code> button, the pause menu, and once on Stage 1 of each world.
+          </p>
+        </div>
+
+        <div class="shapes-strip">
+          <div class="shape-card"><span class="shape-name">Straight Line</span><span class="shape-out">Floating Bridge</span></div>
+          <div class="shape-card"><span class="shape-name">Circle</span><span class="shape-out">Gravity Well</span></div>
+          <div class="shape-card"><span class="shape-name">Zigzag</span><span class="shape-out">Bounce Field</span></div>
+          <div class="shape-card"><span class="shape-name">Spiral</span><span class="shape-out">Energy Lift</span></div>
+          <div class="shape-card"><span class="shape-name">Closed Loop</span><span class="shape-out">Energy Cage</span></div>
+        </div>
+
+        <div class="table-wrap">
+          <table class="controls-table">
+            <thead>
+              <tr><th>Action</th><th>Desktop (Keyboard / Mouse)</th><th>Mobile (Touch)</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>Move &amp; Camera</td><td><code>WASD</code> / Arrow Keys · Drag mouse</td><td>Virtual Joystick · Touch drag</td></tr>
+              <tr><td>Jump</td><td><code>SPACE</code></td><td><code>JUMP</code> button</td></tr>
+              <tr><td>Sprint</td><td><code>SHIFT</code></td><td><code>RUN</code> toggle</td></tr>
+              <tr><td>Special Ability</td><td><code>F</code></td><td><code>ABILITY</code> button</td></tr>
+              <tr><td>Motion-to-Matter</td><td><code>Hold Q</code> → walk shape → release</td><td><code>CREATE</code> button</td></tr>
+              <tr><td>Carry / Drop Item or Key</td><td><code>Hold Z</code> (release to drop)</td><td><code>HOLD Z</code> button</td></tr>
+              <tr><td>Interact / Boop</td><td><code>E</code></td><td><code>BOOP</code> button</td></tr>
+              <tr><td>Shape Reference</td><td><code>X</code></td><td><code>GUIDE</code> button</td></tr>
+              <tr><td>Emotes &amp; Dances</td><td><code>1–4</code> or Emote Bubble (<code>G</code>)</td><td>Emote Bubble</td></tr>
+              <tr><td>Pause / Settings</td><td><code>Esc</code> / <code>P</code></td><td>Pause button</td></tr>
+              <tr><td>Fullscreen (Windows App)</td><td><code>F11</code></td><td>Landscape fullscreen</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- SCREENSHOTS -->
+    <section class="section section-alt" id="screenshots">
+      <div class="container">
+        <div class="section-head-stack">
+          <p class="eyebrow">Real In-Game Captures</p>
+          <h2>Screenshots</h2>
+          <p class="section-lead">Select any screenshot to view it larger.</p>
+        </div>
+        <div class="shots-grid">
+          <figure class="shot-card" data-src="./assets/homepage.png" data-caption="Homepage — live 3D Maker preview and five unified Maker colors">
+            <img src="./assets/homepage.png" alt="MOCHIMORA homepage with live 3D Maker preview" loading="lazy" />
+            <figcaption>Homepage &amp; Live Maker Preview</figcaption>
+          </figure>
+          <figure class="shot-card" data-src="./assets/forest-gameplay.png" data-caption="Forest World Stage 1 — clean HUD with GUIDE button and Mint Teal Maker">
+            <img src="./assets/forest-gameplay.png" alt="MOCHIMORA Forest World gameplay screenshot" loading="lazy" />
+            <figcaption>Forest World Gameplay</figcaption>
+          </figure>
+          <figure class="shot-card" data-src="./assets/store-try-before-buy.png" data-caption="Maker Boutique — non-destructive Try Before Buying preview of Monarch Sovereign">
+            <img src="./assets/store-try-before-buy.png" alt="MOCHIMORA Store showing Try Before Buying feature" loading="lazy" />
+            <figcaption>Maker Boutique — Try Before Buying</figcaption>
+          </figure>
+          <figure class="shot-card" data-src="./assets/how-to-play.png" data-caption="Built-in 6-step illustrated How to Play guide showing all five magic shapes">
+            <img src="./assets/how-to-play.png" alt="MOCHIMORA illustrated How to Play guide" loading="lazy" />
+            <figcaption>Illustrated How to Play Guide</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- COMPATIBILITY -->
+    <section class="section" id="compatibility">
+      <div class="container">
+        <div class="section-head-stack">
+          <p class="eyebrow">Verified Targets</p>
+          <h2>Device &amp; Platform Compatibility</h2>
+        </div>
+        <div class="compat-grid">
+          <article class="card">
+            <h3>Web Browsers</h3>
+            <p>Runs in WebGL-capable desktop and mobile browsers over HTTPS and secure WebSockets (WSS).</p>
+          </article>
+          <article class="card">
+            <h3>Android</h3>
+            <p>Packaged as a landscape Capacitor APK (<code>com.mochimora.game</code>) with touch controls and online multiplayer.</p>
+          </article>
+          <article class="card">
+            <h3>Windows (64-bit)</h3>
+            <p>Packaged as Electron x64 NSIS installer and portable executable with <code>F11</code> fullscreen support.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- DOWNLOADS -->
+    <section class="section section-alt" id="downloads">
+      <div class="container">
+        <div class="section-head-stack">
+          <p class="eyebrow">Release v1.0.2</p>
+          <h2>Downloads</h2>
+          <p class="section-lead">
+            Configure the public APK and EXE URLs in <code>games-config.js</code>. Until URLs are
+            entered, buttons safely show <strong>Downloads coming soon</strong> while
+            <a href="https://mochimora.onrender.com/" target="_blank" rel="noopener noreferrer">Play Online</a>
+            remains live.
+          </p>
+        </div>
+        <div id="mochimoraDownloadsGrid" class="downloads-grid"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <span class="brand-mark brand-mark-sm" aria-hidden="true">BM</span>
+        <span><strong>BRAINROT ME</strong> · © <span data-year>2027</span></span>
+      </div>
+      <div class="footer-links">
+        <a href="./game.html">Home</a>
+        <a href="./games.html">Games</a>
+        <a href="./downloads.html">Downloads</a>
+        <a href="./about.html">About</a>
+        <a href="./contact.html">Contact</a>
+        <a href="https://mochimora.onrender.com/" target="_blank" rel="noopener noreferrer">MOCHIMORA Play Online</a>
+      </div>
+    </div>
+  </footer>
+
+  <div class="lightbox" id="lightbox" hidden role="dialog" aria-modal="true" aria-label="Screenshot preview">
+    <button class="lightbox-close" id="lightboxClose" type="button" aria-label="Close preview">&times;</button>
+    <img id="lightboxImg" src="" alt="" />
+    <p id="lightboxCaption"></p>
+  </div>
+
+  <script src="./games-config.js"></script>
+  <script src="./app.js"></script>
+</body>
+</html>

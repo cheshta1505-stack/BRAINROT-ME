@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Downloads — BRAINROT ME</title>
+  <meta
+    name="description"
+    content="Central download hub for BRAINROT ME games including MOCHIMORA for Android and Windows."
+  />
+  <meta property="og:title" content="Downloads — BRAINROT ME" />
+  <meta property="og:description" content="Download Android APK and Windows desktop builds for BRAINROT ME releases." />
+  <meta name="theme-color" content="#171525" />
+  <link rel="icon" type="image/svg+xml" href="./assets/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="./gamestyle.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a class="brand" href="./game.html" aria-label="BRAINROT ME home">
+        <span class="brand-mark" aria-hidden="true">BM</span>
+        <span class="brand-text">BRAINROT ME</span>
+      </a>
+
+      <button class="nav-toggle" id="navToggle" type="button" aria-expanded="false" aria-controls="navLinks" aria-label="Toggle navigation menu">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav class="nav-links" id="navLinks" aria-label="Primary">
+        <a href="./game.html">Home</a>
+        <a href="./games.html">Games</a>
+        <a href="./downloads.html" class="active">Downloads</a>
+        <a href="./about.html">About</a>
+        <a href="./contact.html">Contact</a>
+        <a class="btn btn-primary btn-sm" href="https://mochimora.onrender.com/" target="_blank" rel="noopener noreferrer">Play Online</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="page-hero">
+      <div class="container">
+        <p class="eyebrow">Central Download Hub</p>
+        <h1>Downloads</h1>
+        <p class="hero-subtitle">
+          Android and Windows builds for BRAINROT ME games. Download links are managed centrally in
+          <code>games-config.js</code> so future games slot right in.
+        </p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div id="allDownloadsContainer"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <span class="brand-mark brand-mark-sm" aria-hidden="true">BM</span>
+        <span><strong>BRAINROT ME</strong> · © <span data-year>2027</span></span>
+      </div>
+      <div class="footer-links">
+        <a href="./game.html">Home</a>
+        <a href="./games.html">Games</a>
+        <a href="./downloads.html">Downloads</a>
+        <a href="./about.html">About</a>
+        <a href="./contact.html">Contact</a>
+        <a href="https://mochimora.onrender.com/" target="_blank" rel="noopener noreferrer">MOCHIMORA Play Online</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="./games-config.js"></script>
+  <script src="./app.js"></script>
+</body>
+</html>
