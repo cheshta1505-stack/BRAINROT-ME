@@ -1,8 +1,8 @@
 # BRAINROT ME — Multi-Game Platform Website
 
-Official website for **BRAINROT ME**, an independent gaming platform publishing experimental multiplayer worlds. Currently live with its first release: **MOCHIMORA** (`https://mochimora.onrender.com/`).
+Official website for **BRAINROT ME**, an independent gaming platform publishing experimental multiplayer worlds. Currently live at **[https://brainrot-me-eight.vercel.app/](https://brainrot-me-eight.vercel.app/)** with its first release: **MOCHIMORA** (**[https://mochimora.onrender.com/](https://mochimora.onrender.com/)**).
 
-Built with clean static HTML, CSS, and vanilla JavaScript — zero build step required — designed around the studio palette: midnight purple (`#171525`), lavender (`#A78BFA`), and white (`#FFFFFF`).
+Built with clean static HTML, CSS, and vanilla JavaScript — zero build step required — designed around the studio palette: midnight purple (`#171525`), lavender (`#A78BFA`), and white (`#FFFFFF`), with no green accents.
 
 ## Website Structure
 
@@ -10,7 +10,7 @@ Built with clean static HTML, CSS, and vanilla JavaScript — zero build step re
 .
 ├── game.html              # Homepage (served at / via vercel.json)
 ├── games.html             # Games catalog with All / Available / Coming Soon filters
-├── mochimora.html         # Dedicated MOCHIMORA page (10 worlds, modes, mechanics, controls, screenshots, downloads)
+├── mochimora.html         # Dedicated MOCHIMORA page (cross-shaped maps, 10 worlds, graphics, modes, controls, screenshots, downloads)
 ├── downloads.html         # Central downloads hub driven by games-config.js
 ├── about.html             # Studio and platform overview
 ├── contact.html           # Direct contact page (brainrotme79@gmail.com) with copy button
@@ -22,12 +22,21 @@ Built with clean static HTML, CSS, and vanilla JavaScript — zero build step re
 ├── README.md              # Documentation
 └── assets/
     ├── favicon.svg
-    ├── forest-gameplay.png
-    ├── homepage.png
-    ├── how-to-play.png
+    ├── forest-gameplay.png      # Cross-shaped Forest World Stage 1 hub & arms
+    ├── graphics-settings.png    # Pause menu Low / Medium / High graphics selector
+    ├── homepage.png             # Latest MOCHIMORA homepage with 100 cross stages
+    ├── how-to-play.png          # 6-step illustrated How to Play guide
     ├── mochimora-logo.svg
-    └── store-try-before-buy.png
+    └── store-try-before-buy.png # Maker Boutique Try Before Buying preview
 ```
+
+## Current MOCHIMORA Highlights Reflected on the Site
+
+- **Cross-shaped map redesign across all 100 stages:** Spacious central hub (`46–52m` wide) with 10-slot monument ring, compass archways, and four long connected pathways (`NORTH`, `SOUTH`, `EAST`, `WEST`).
+- **Obstacle spacing:** Minimum `24.0m` (`20` player steps) rule; audited global minimum `32.0m` (`26.7` steps) with zero overlaps across all `100` stages.
+- **Adaptive graphics & performance:** `LOW`, `MEDIUM`, and `HIGH` presets in Pause → Settings, instanced particles/vegetation, shared geometries, hidden-tab pause, dynamic resolution, and `82.1%` fewer Forest 1 `LOW` draw calls (`2,062 → 369`).
+- **Multiplayer:** `PLAY TOGETHER` (co-op) and `RACE` modes for `2–5` players using 4-character invite codes across all `10` worlds.
+- **Cosmetics & Emotes:** `13` costumes (`Classic Maker` + `12` purchasable), `5` free unified base colors with bound abilities (`F`), `4` special finishes, `5` trails, `4` nameplates, `Try Before Buying` previews, and `19` synced emotes.
 
 ## How to Add a Future Game
 
@@ -36,8 +45,6 @@ Open **`games-config.js`** and append a new object to `window.BRAINROT_GAMES`. N
 - **Homepage (`game.html`)**: Featured Games section (when `featured: true`) and Coming Soon section (when `status: 'coming_soon'`)
 - **Games Catalog (`games.html`)**: Automatically filterable under `All`, `Available`, or `Coming Soon`
 - **Downloads Hub (`downloads.html`)**: Automatically listed when `downloads` contains one or more entries
-
-Example structure (replace placeholder values with your real game details and assets):
 
 ```js
 {
@@ -52,7 +59,7 @@ Example structure (replace placeholder values with your real game details and as
   coverAlt: 'Description of your game cover image',
   shortDescription: 'Concise summary for catalog cards.',
   version: 'v0.1.0',
-  downloads: [], // Optional download entries using the schema below
+  downloads: [],
 }
 ```
 
@@ -62,39 +69,25 @@ Adjust `window.BRAINROT_COMING_SOON_SLOTS` in `games-config.js` to control how m
 
 Three MOCHIMORA download options are pre-configured in **`games-config.js`** under `mochimora.downloads`:
 
-1. `android-apk` — `MOCHIMORA-Android-debug.apk` (Android APK)
-2. `windows-installer` — `MOCHIMORA-Setup-1.0.2.exe` (Windows x64 NSIS Installer)
-3. `windows-portable` — `MOCHIMORA-Portable-1.0.2.exe` (Windows x64 Portable EXE)
+1. `android-apk` — `MOCHIMORA-Android-debug.apk` (Android APK, 4.55 MB)
+2. `windows-installer` — `MOCHIMORA-Setup-1.0.2.exe` (Windows x64 NSIS Installer, 87.36 MB)
+3. `windows-portable` — `MOCHIMORA-Portable-1.0.2.exe` (Windows x64 Portable EXE, 80.76 MB)
 
-To activate any download:
-
-1. Upload the file to a public HTTPS host (such as a GitHub Release asset on `BRAINROT-ME` or another CDN/storage URL).
-2. Paste the verified public `https://` URL into that entry's `url` field in `games-config.js`.
-3. Commit and push to `main` — Vercel automatically redeploys with live download buttons.
-
-While `url` is `""` (empty) or not an `https://` URL, buttons safely stay disabled and display **Downloads coming soon** rather than broken links.
+> **Current status:** The public `BRAINROT-ME` `v1.0.2` GitHub release tag exists, but no binary assets are uploaded to it yet (the originals remain safely preserved on the private `Mochimora` repository). Until verified public HTTPS links are uploaded and pasted into `games-config.js`, buttons stay safely disabled and display **Downloads coming soon**.
 
 ## Deployment (Vercel)
 
-This site is configured for zero-build static hosting on Vercel:
-
 - **Repository**: `cheshta1505-stack/BRAINROT-ME`
 - **Production Branch**: `main`
-- **Vercel Project Name**: `brainrot-me`
-- **Framework Preset**: Other (static HTML/CSS/JS)
-- **Root Directory**: `.` (repository root)
-- **Build Command**: *(empty / none)*
-- **Output Directory**: `.` (repository root)
+- **Live URL**: `https://brainrot-me-eight.vercel.app/`
+- **Framework Preset**: Other (static HTML/CSS/JS, zero build step)
+- **Root / Output Directory**: `.`
 
-`vercel.json` handles:
+`vercel.json` handles `cleanUrls: true`, `/` → `/game` rewrite, and security headers (`X-Content-Type-Options: nosniff`, `Referrer-Policy: strict-origin-when-cross-origin`).
 
-- `cleanUrls: true` (`/games`, `/mochimora`, `/downloads`, `/about`, `/contact`)
-- Root rewrite from `/` to `/game` (serves `game.html` with `cleanUrls: true`)
-- Security headers (`X-Content-Type-Options: nosniff`, `Referrer-Policy: strict-origin-when-cross-origin`)
+## Local Preview
 
-### Local Preview
-
-Serve the directory with any static HTTP server (for example, `npx serve .` or `python -m http.server 8080`) and open `http://localhost:8080/game.html`.
+Serve the directory with any static HTTP server (e.g., `npx serve .` or `python -m http.server 8080`) and open `http://localhost:8080/game.html`.
 
 ## Contact
 
